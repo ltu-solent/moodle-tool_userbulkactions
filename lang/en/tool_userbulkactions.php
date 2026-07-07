@@ -34,3 +34,4 @@ $string['suspend'] = 'Suspend';
 
 $string['unrecognisedaction'] = 'Unrecognised action';
 $string['unsuspend'] = 'Unsuspend';
+$string['updateusers'] = 'Update users';

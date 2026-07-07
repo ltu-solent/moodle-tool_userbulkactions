@@ -17,6 +17,7 @@
 namespace tool_userbulkactions\local\hooks;
 
 use action_link;
+use core\lang_string;
 use moodle_url;
 
 /**
@@ -34,7 +35,7 @@ class extend_bulk_user_actions {
      */
     public static function callback(\core_user\hook\extend_bulk_user_actions $hook): void {
         global $PAGE;
-        $category = null;
+        $category = new lang_string('updateusers', 'tool_userbulkactions');
 
         $syscontext = \context_system::instance();
         if (has_capability('moodle/user:update', $syscontext)) {

@@ -1,6 +1,6 @@
 # User Bulk actions
 
-This plugin is based on Marina Glancy's [https://github.com/marinaglancy/moodle-tool_bulkactiondemo](tool_bulkactionsdemo).
+This plugin is based on Marina Glancy's [tool_bulkactionsdemo](https://github.com/marinaglancy/moodle-tool_bulkactiondemo).
 
 It is compatible with Moodle 4.5+
 
